@@ -792,6 +792,14 @@
   "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ed1dc2ebe5d841bb8cf16dbd16144006/version/0"
  },
  {
+  "name": "CNBC TV18",
+  "external_id": "1580000184",
+  "asset_id": 9487640,
+  "dash_url": null,
+  "hls_url": "https://play.hbomax.com/series/urn:hbo:series:GXYpPIADnhsPCwgEAAArH?camp=Generic-HBOMAXtion=play",
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/162906da4ee64acbb861912e3eb59a6e/version/0"
+ },
+ {
   "name": "CNBC Awaaz",
   "external_id": "1580000172",
   "asset_id": 9487639,

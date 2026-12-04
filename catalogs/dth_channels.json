@@ -133,7 +133,7 @@
   "asset_id": 9624893,
   "dash_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Kannada_HD/dash/Zee_Kannada_HD.mpd",
   "hls_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Kannada_HD/hls/Zee_Kannada_HD.m3u8",
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/92112f32b7a54549ba96569eaa6e8165/version/0"
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/92112f32b7a54549ba96569eaa6e8165/version/1"
  },
  {
   "name": "Zee Tamil HD",
@@ -149,7 +149,7 @@
   "asset_id": 9624891,
   "dash_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Telugu_HD/dash/ZEE_Telugu_HD.mpd",
   "hls_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Telugu_HD/hls/ZEE_Telugu_HD.m3u8",
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/490ee6b1a0da4e34bdac8eb3f42a3aa3/version/0"
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/490ee6b1a0da4e34bdac8eb3f42a3aa3/version/1"
  },
  {
   "name": "ZEE PUNJABI",

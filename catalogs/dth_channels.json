@@ -712,14 +712,6 @@
   "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/53ed0200ec6d4be2b53428151f989dc8/version/0"
  },
  {
-  "name": "Zoom",
-  "external_id": "HE_E_11522",
-  "asset_id": 9487084,
-  "dash_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zoom/dash/Zoom.mpd",
-  "hls_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zoom/hls/Zoom.m3u8",
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/fbcb2aedbbe9401f8193fa30459457cb/version/0"
- },
- {
   "name": "ZEE TV HD",
   "external_id": "HE_E_11408",
   "asset_id": 9487083,
@@ -734,14 +726,6 @@
   "dash_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd",
   "hls_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/hls/Wion.m3u8",
   "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/694b0febe0764881a4aeaf7ca6f400af/version/1"
- },
- {
-  "name": "ET Now",
-  "external_id": "HE_E_11730",
-  "asset_id": 9487081,
-  "dash_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ET_Now/dash/ET_Now.mpd",
-  "hls_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ET_Now/hls/ET_Now.m3u8",
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/2c7d7d4b79ba4ba3a595130b7e5165b5/version/2"
  },
  {
   "name": "9X Jalwa",
@@ -1205,7 +1189,7 @@
   "asset_id": 9515160,
   "dash_url": null,
   "hls_url": null,
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4796947ae1984eaa9e8f7ce772c446c4/version/2"
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4796947ae1984eaa9e8f7ce772c446c4/version/3"
  },
  {
   "name": "Star Sports 1 HD Digital",

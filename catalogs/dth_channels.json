@@ -352,14 +352,6 @@
   "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cccd2198f50148f9b4254243d871e9d8/version/0"
  },
  {
-  "name": "TIMES NOW NAVBHARAT",
-  "external_id": "vzy_32",
-  "asset_id": 6792351,
-  "dash_url": null,
-  "hls_url": "https://dp8vjjam4foas.cloudfront.net/master.m3u8",
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/077290799aca4976ab294479210747bf/version/1"
- },
- {
   "name": "Good News Today",
   "external_id": "vzy_91329",
   "asset_id": 7712516,
@@ -1189,7 +1181,7 @@
   "asset_id": 9515160,
   "dash_url": null,
   "hls_url": null,
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4796947ae1984eaa9e8f7ce772c446c4/version/3"
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4796947ae1984eaa9e8f7ce772c446c4/version/5"
  },
  {
   "name": "Star Sports 1 HD Digital",
@@ -1197,7 +1189,7 @@
   "asset_id": 9515159,
   "dash_url": null,
   "hls_url": null,
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bab798478e714be3a5ae861fc04606f0/version/0"
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a00c1f192a4f4bb782d2bdea7f90c720/version/0"
  },
  {
   "name": "Star Sports 1 Kannada Digital",

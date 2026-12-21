@@ -325,7 +325,7 @@
   "asset_id": 9518154,
   "dash_url": null,
   "hls_url": null,
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cc5663bbd06940eb82ecbd62acc53100/version/3"
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cc5663bbd06940eb82ecbd62acc53100/version/4"
  },
  {
   "name": "Sony Marathi",
@@ -997,7 +997,7 @@
   "asset_id": 9498969,
   "dash_url": null,
   "hls_url": "https://play.hbomax.com/series/urn:hbo:series:GXYpPIADnhsPCwgEAAArH?camp=Generic-HBOMAXtion=play",
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8482bb7a8d134b94aa82ba518a05ca19/version/4"
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8482bb7a8d134b94aa82ba518a05ca19/version/5"
  },
  {
   "name": "Sonic digital",
@@ -1189,7 +1189,7 @@
   "asset_id": 9515159,
   "dash_url": null,
   "hls_url": null,
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a00c1f192a4f4bb782d2bdea7f90c720/version/0"
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bab798478e714be3a5ae861fc04606f0/version/0"
  },
  {
   "name": "Star Sports 1 Kannada Digital",
@@ -1229,7 +1229,7 @@
   "asset_id": 9504795,
   "dash_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Marathi_HD/dash/Zee_Marathi_HD.mpd",
   "hls_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Marathi_HD/hls/Zee_Marathi_HD.m3u8",
-  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5eaa9d415bbc4f78bf7ec9f37ca01e90/version/0"
+  "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5eaa9d415bbc4f78bf7ec9f37ca01e90/version/1"
  },
  {
   "name": "SET HD",

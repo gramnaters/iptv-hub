@@ -161,6 +161,9 @@ https://premiumplugx.org/plugj/zee5.php/0-9-tvhd_0.m3u8
 #EXTINF:-1 tvg-id="0-9-channel_122044711" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-channel_122044711/list/1920x1080list823b2c22c4344831a7e5f42e44410e50.png" group-title="ZEE5", &TV HD
 #EXTVLCOPT:http-user-agent=com.graymatrix.did;Android TV;5.82.6(203230929);Android(10);Xiaomi(Redmi Note 8 Pro)
 https://premiumplugx.org/plugj/zee5.php/0-9-channel_122044711.m3u8
+#EXTINF:-1 tvg-id="0-9-9z51123431" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-9z51123431/list/1920x1080listba567baef84942f79a2e3ac849cbbad88835be0326c54b7cb31ccb733c5f0650.png" group-title="ZEE5",  Zee Magic
+#EXTVLCOPT:http-user-agent=com.graymatrix.did;Android TV;5.82.6(203230929);Android(10);Xiaomi(Redmi Note 8 Pro)
+https://premiumplugx.org/plugj/zee5.php/0-9-9z51123431.m3u8
 #EXTINF:-1 tvg-id="0-9-9z5910526" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-9z5910526/list/1920x1080list167ee27b9ca34f9e9fedea9957e88b73.png" group-title="ZEE5", Tiny Pop
 #EXTVLCOPT:http-user-agent=com.graymatrix.did;Android TV;5.82.6(203230929);Android(10);Xiaomi(Redmi Note 8 Pro)
 https://premiumplugx.org/plugj/zee5.php/0-9-9z5910526.m3u8

@@ -206,7 +206,7 @@ https://premiumplugx.org/plugj/zee5.php/0-9-zeecinemauk.m3u8
 #EXTINF:-1 tvg-id="0-9-zeecinemaintl" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-zeecinemaintl/list/1920x1080listb14aad0d90b644e8ba27a9d15842fe9c.png" group-title="ZEE5", Zee Cinema ME
 #EXTVLCOPT:http-user-agent=com.graymatrix.did;Android TV;5.82.6(203230929);Android(10);Xiaomi(Redmi Note 8 Pro)
 https://premiumplugx.org/plugj/zee5.php/0-9-zeecinemaintl.m3u8
-#EXTINF:-1 tvg-id="0-9-zeecinemahd" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-zeecinemahd/list/1920x1080list51fc913c9c60488f9e99c5385a06cded050ea8c4e58348a58f09faca61b1bca2.png" group-title="ZEE5", Zee Cinema HD
+#EXTINF:-1 tvg-id="0-9-zeecinemahd" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-zeecinemahd/list/1920x1080list8f107cf386244384b94f5b6f403bd3dcc55135033b964f13aef0b3724fd1d3bf.png" group-title="ZEE5", Zee Cinema HD
 #EXTVLCOPT:http-user-agent=com.graymatrix.did;Android TV;5.82.6(203230929);Android(10);Xiaomi(Redmi Note 8 Pro)
 https://premiumplugx.org/plugj/zee5.php/0-9-zeecinemahd.m3u8
 #EXTINF:-1 tvg-id="0-9-zeecinema" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-zeecinema/list/1920x1080list403630fe2cb2485db8bddad83245f88b.png" group-title="ZEE5", Zee Cinema

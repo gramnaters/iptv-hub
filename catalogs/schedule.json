@@ -5,9 +5,9 @@
   "expires": "2026-11-27 14:40 UTC"
  },
  "sony": {
-  "last": 1798406405,
-  "updated": "2026-12-27 21:20 UTC",
-  "expires": "2026-12-28 09:20 UTC"
+  "last": 1798421592,
+  "updated": "2026-12-28 01:33 UTC",
+  "expires": "2026-12-28 13:33 UTC"
  },
  "zee5": {
   "last": 1793107728,
@@ -15,23 +15,23 @@
   "expires": null
  },
  "vzy": {
-  "last": 1798406411,
-  "updated": "2026-12-27 21:20 UTC",
+  "last": 1798421598,
+  "updated": "2026-12-28 01:33 UTC",
   "expires": null
  },
  "fancode": {
-  "last": 1798406418,
-  "updated": "2026-12-27 21:20 UTC",
+  "last": 1798421605,
+  "updated": "2026-12-28 01:33 UTC",
   "expires": null
  },
  "sunnxt": {
-  "last": 1798390353,
-  "updated": "2026-12-27 16:52 UTC",
+  "last": 1798421606,
+  "updated": "2026-12-28 01:33 UTC",
   "expires": null
  },
  "free": {
-  "last": 1798390353,
-  "updated": "2026-12-27 16:52 UTC",
+  "last": 1798421606,
+  "updated": "2026-12-28 01:33 UTC",
   "expires": "2028-03-05 19:51 UTC"
  },
  "zee5live": {

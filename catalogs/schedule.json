@@ -5,9 +5,9 @@
   "expires": "2026-11-27 14:40 UTC"
  },
  "sony": {
-  "last": 1798569651,
-  "updated": "2026-12-29 18:40 UTC",
-  "expires": "2026-12-30 06:40 UTC"
+  "last": 1798589975,
+  "updated": "2026-12-30 00:19 UTC",
+  "expires": null
  },
  "zee5": {
   "last": 1793107728,
@@ -15,13 +15,13 @@
   "expires": null
  },
  "vzy": {
-  "last": 1798569657,
-  "updated": "2026-12-29 18:40 UTC",
+  "last": 1798589978,
+  "updated": "2026-12-30 00:19 UTC",
   "expires": null
  },
  "fancode": {
-  "last": 1798569663,
-  "updated": "2026-12-29 18:41 UTC",
+  "last": 1798589984,
+  "updated": "2026-12-30 00:19 UTC",
   "expires": null
  },
  "sunnxt": {
